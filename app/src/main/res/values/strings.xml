@@ -6,4 +6,9 @@
     <string name="phone_number">Phone Number</string>
     <string name="password">Password</string>
     <string name="complete_registration">Complete Registration</string>
+    <string name="last_name_preview">Last Name:</string>
+    <string name="first_name_preview">First Name:</string>
+    <string name="email_preview">Email:</string>
+    <string name="phone_number_preview">Phone Number:</string>
+    <string name="occupation_preview">Occupation:</string>
 </resources>

@@ -27,7 +27,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:fontFamily="serif"
-                android:text="First Name:"
+                android:text="@string/first_name_preview"
                 android:textColor="#545252"
                 android:textSize="18sp" />
 
@@ -44,7 +44,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
                 android:fontFamily="serif"
-                android:text="Last Name:"
+                android:text="@string/last_name_preview"
                 android:textColor="#545252"
                 android:textSize="18sp" />
 
@@ -61,7 +61,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
                 android:fontFamily="serif"
-                android:text="Email:"
+                android:text="@string/email_preview"
                 android:textColor="#545252"
                 android:textSize="18sp"/>
 
@@ -70,7 +70,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:fontFamily="serif"
-                android:textColor="#545252"
+                android:textColor="#2196F3"
                 android:textSize="18sp"
                 android:clickable="true"/>
 
@@ -79,7 +79,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
                 android:fontFamily="serif"
-                android:text="Phone Number:"
+                android:text="@string/phone_number_preview"
                 android:textColor="#545252"
                 android:textSize="18sp" />
 
@@ -88,7 +88,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:fontFamily="serif"
-                android:textColor="#545252"
+                android:textColor="#2196F3"
                 android:textSize="18sp"
                 android:clickable="true"/>
 
@@ -97,7 +97,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
                 android:fontFamily="serif"
-                android:text="Occupation:"
+                android:text="@string/occupation_preview"
                 android:textColor="#545252"
                 android:textSize="18sp" />
 
