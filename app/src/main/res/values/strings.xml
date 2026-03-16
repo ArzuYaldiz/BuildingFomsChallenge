@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">BuildingFomsChallenge</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="email">Email</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="password">Password</string>
+    <string name="complete_registration">Complete Registration</string>
+</resources>
